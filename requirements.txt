@@ -1,0 +1,10 @@
+# Core GCS / MAVLink
+tkintermapview
+pymavlink
+requests
+Pillow
+
+# Image and 3D outline processing
+numpy
+opencv-python
+trimesh

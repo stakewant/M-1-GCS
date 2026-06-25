@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Generated missions
+saved_paths/*.json
+!saved_paths/.gitkeep
+
+# Downloaded maps
+downloads/
+
+# SITL binaries and generated data
+sitl/ArduCopter.exe
+sitl/*.dll
+sitl/terrain/
+sitl/logs/
+sitl/eeprom.bin
+*.tlog
+
+# OS
+Thumbs.db
+.DS_Store
