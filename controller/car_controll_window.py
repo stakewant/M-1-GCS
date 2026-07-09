@@ -110,19 +110,6 @@ class CarControllerWindow(tk.Toplevel):
             font=("맑은 고딕", 9, "bold"),
         ).pack(side="left", padx=4)
 
-        tk.Button(
-            switch_bar,
-            text="Cockpit 예정",
-            command=lambda: messagebox.showinfo("준비 중", "Cockpit Controller는 후속 구현 예정입니다."),
-            font=("맑은 고딕", 9, "bold"),
-        ).pack(side="left", padx=4)
-
-        tk.Button(
-            switch_bar,
-            text="FPS 예정",
-            command=lambda: messagebox.showinfo("준비 중", "FPS는 메인 화면 WASD + 마우스 감도 방식으로 구현 예정입니다."),
-            font=("맑은 고딕", 9, "bold"),
-        ).pack(side="left", padx=4)
 
         tk.Label(
             self,

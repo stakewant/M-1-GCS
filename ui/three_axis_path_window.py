@@ -12,7 +12,7 @@ XY, XZ, YZ 투영 경로를 하나의 연속적인 3차원 Waypoint Mission으�
 - 3D 경로 검증
 - 지도 중심 기준 위도/경도/고도 변환
 - 기존 MissionController의 Editing Mission으로 전달
-- 향후 3D 모델 외곽선을 참조선으로 수신
+- 3D 모델 외곽선을 참조선으로 수신
 
 좌표 규칙:
 - X = East

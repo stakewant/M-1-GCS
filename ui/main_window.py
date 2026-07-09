@@ -414,7 +414,7 @@ class GCSMap(tk.Tk):
         self.last_map_center_update_time = 0
 
         # ------------------------------------------------------------
-        # FPS 컨트롤러 예정 상태
+        # FPS 키 입력 상태
         # ------------------------------------------------------------
         self.fps_mode_enabled = False
         self.fps_mouse_sensitivity = 1.0
